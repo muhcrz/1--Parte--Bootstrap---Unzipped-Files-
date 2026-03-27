@@ -1,0 +1,186 @@
+/* Define uma fonte padrão para todos os elementos */
+* {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Estilos gerais para o corpo da página */
+body {
+  background-color: #252525; /* Cor de fundo do corpo */
+  color: #FFF; /* Cor do texto */
+}
+
+/* Classes para diferentes cores de fundo */
+.primary-bg-color {
+  background-color: #252525;
+}
+
+.destaque {
+  background-color: #000000;
+}
+
+.secondary-bg-color {
+  background-color: #976DF2;
+}
+
+.light-bg-color {
+  background-color: #FCF5EB;
+}
+
+.dark-bg-color {
+  background-color: #000000;
+}
+
+/* Classes para diferentes cores de texto */
+.primary-color {
+  color: #976DF2;
+}
+
+.secondary-color {
+  color: #F2F2F2;
+}
+
+.light-color {
+  color: #FCF5EB;
+}
+
+/* Estilos para a barra de navegação (navbar) */
+
+/* Ajusta a direção e alinhamento dos itens */
+#navbar .navbar-nav {
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+/* Define margem à esquerda */
+#navbar .navbar-nav li {
+  margin-left: 1em;
+}
+
+/* Cor dos links e botões */
+#navbar a,
+#navbar button {
+  color: #FFF;
+}
+
+/* Ajusta posição dos itens */
+#navbar li {
+  position: relative;
+}
+
+/* Ícones */
+#navbar i {
+  font-size: 20px;
+}
+
+/* Hover nos ícones */
+#navbar i:hover {
+  color: #976DF2;
+}
+
+/* Caixa com número (ex: carrinho) */
+#navbar span {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #F83636;
+  text-align: center;
+}
+
+/* Ajuste específico para ícone de bag */
+#bag-item span {
+  left: 20px;
+}
+
+/* Logo/brand */
+#navbar-brand {
+  font-weight: 700;
+  width: 100%;
+  text-align: center;
+}
+
+/* Hover em link "sobre" */
+#sobre a:hover {
+  color: #0B0B0B !important;
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+  #navbar-brand {
+    text-align: left;
+  }
+}
+
+/* Espaçamento entre itens */
+#navbar-items {
+  justify-content: space-between;
+}
+
+/* Ajustes para telas maiores */
+@media (min-width: 768px) {
+  #navbar-items {
+    display: flex;
+    min-width: 80%;
+  }
+}
+
+/* Formulários */
+#search-form,
+#news-form {
+  width: 100%;
+  margin: 2em 0;
+}
+
+/* Ajustes em telas maiores */
+@media (min-width: 768px) {
+  #search-form,
+  #news-form {
+    width: 50%;
+    margin: 0;
+  }
+}
+
+/* Inputs */
+#search-form input,
+#news-form input {
+  border: 2px solid #F2F2F2;
+  border-radius: 3px;
+  padding: 5px 15px;
+}
+
+/* Inputs focados */
+#search-form input,
+#news-form input {
+  background-color: transparent;
+  border: none;
+  color: #FFF;
+}
+
+/* Focus */
+#search-form input:focus,
+#news-form input:focus {
+  box-shadow: none;
+}
+
+/* Placeholder */
+#search-form input::placeholder,
+#news-form input::placeholder {
+  color: #FFF;
+}
+
+/* Bottom navbar */
+#bottom-navbar .container {
+  justify-content: flex-end;
+}
+
+#bottom-navbar-container a {
+  color: #FFF;
+  font-weight: 600;
+}
+
+/* Botão toggle */
+#navbar-toggler {
+  font-size: 1.5em;
+}
